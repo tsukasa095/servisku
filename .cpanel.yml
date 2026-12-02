@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - /bin/cp -R . /home/komikmem/servisku
+    - /bin/cp -R public/. /home/komikmem/public_html/
+    - /bin/cp /home/komikmem/servisku/public/index-hosting.php /home/komikmem/public_html/index.php
